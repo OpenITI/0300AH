@@ -1,20 +1,19 @@
-00#VERS#CLENGTH##: 10834
-00#VERS#LENGTH###: 2541
+00#VERS#CLENGTH##: 10690
+00#VERS#LENGTH###: 2520
 00#VERS#URI######: 0300CisaIbnYahya.AbuqratFiAkhlat.GRAR000092-ara1
-80#VERS#BASED####: http://www.worldcat.org/oclc/976591135,
-    https://www.graeco-arabic-studies.org/single-text/text/mattock-119.html
+80#VERS#BASED####:
+    https://www.graeco-arabic-studies.org/view/hipp.dehum-transl-ar1
 80#VERS#COLLATED#: permalink, permalink, permalink
 80#VERS#LINKS####: all@id, vol1@id, vol2@id, vol3@id, volX@id
-90#VERS#ANNOTATOR: the name of the annotator (latin characters; please
-    use consistently)
-90#VERS#COMMENT##: Ed. John N. Mattock and Malcolm C. Lyons (1971),
-    Kitāb Buqrāṭ fī l-aḫlāṭ (Hippocrates: On humours).  Kitāb al-ġiḏāʾ li-
-    Buqrāṭ (Hippocrates: On nutriment). (Arabic Technical and Scientific
-    Texts 6) W. Heffer and Sons, Cambridge, vol. 6 pp. 1-37.
-    All paratextual elements
-    (introductions, footnotes, indices, ...)
-    removed by HRH and MGR (OpenITI Clean operation, 2023)
-    Link to the text file as it was before it was cleaned:
-    https://raw.githubusercontent.com/OpenITI/0300AH/pre-clean/data/0300CisaIbnYahya/0300CisaIbnYahya.AbuqratFiAkhlat/0300CisaIbnYahya.AbuqratFiAkhlat.GRAR000092-ara1
+90#VERS#ANNOTATOR: the name of the annotator (latin characters; please use
+    consistently)
+90#VERS#COMMENT##: ed. Mattock 1971 -- Mattock, John N. Kitāb Buqrāṭ fī l-aḫlāṭ
+    (Hippocrates: On humours). Kitāb al-ġiḏāʾ li-Buqrāṭ
+    (Hippocrates: On nutriment). Arabic Technical and Scientific Texts 6.
+    Cambridge (W. Heffer and Sons) 1971, 1–37.
+    The text contains two sets of page numbers:
+    * PageV01P001...037: Page numbers of the Mattock 1971 ed.
+    * PageVoP248...262: ed. Overwien, Oliver. Hipocratis De humoribus.
+        Corpus Medicorum Graecorum I 3,1. Berlin (De Gruyter) 2014, 248–262.
 90#VERS#DATE#####: YYYY-MM-DD
-90#VERS#ISSUES###: PRIMARY_VERSION, CLEANED_VERSION
+90#VERS#ISSUES###: CLEANED_VERSION
